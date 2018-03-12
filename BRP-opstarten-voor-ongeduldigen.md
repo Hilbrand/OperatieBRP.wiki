@@ -1,3 +1,7 @@
+Deze beschrijving heeft betrekking op de 1e vrijgave van de operatieBRP bron code. Gemaakte aanpassingen in de broncode om het werkend te krijgen zijn te vinden in de branch: [1evrijgave](../../tree/1evrijgave)
+
+***
+
 Het doel van deze actie is om te onderzoeken of het mogelijk is de applicaties van het BRP op te starten zonder gehinderd te worden door enige voorkennis. Dit is een verhalende handleiding van dit process om de applicaties op te starten om het een beetje leuk te houden en pretendeert niet de meest optimale manier te zijn om deze applicaties op te starten, of mogelijk ook niet eens de juiste methode. Daarom moet het niet als een echte handleiding worden beschouwd. Deze repository bevat alle aanpassingen/hacks die ik heb gemaakt om het werkend te krijgen.
 
 ## Voorbereiding
