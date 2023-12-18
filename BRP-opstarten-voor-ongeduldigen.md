@@ -18,11 +18,12 @@ Ook moet de Postgres client geïnstalleerd zijn om met de docker database te kun
 
 `createdb -U brp -E UTF-8 brp`
 
-Vervolgens moeten de database tabellen worden ingeladen. In staan in de map: [Broncode/database-code-58.0.4/brp-database/src/main/resources/bmr/Postgres/](../tree/1evrijgave/Broncode/database-code-58.0.4/brp-database/src/main/resources/bmr/Postgres/) Voor het gemaakt heb ik alle tabellen ingeladen, en dat ging prima. Ik moest een kleine aanpassing making ivm met een validate melding gerelateerd aan locale encoding en mogelijk veroorzaakt door een verschil in Postgres versie, ik heb het verder niet uitgezocht. In deze code base is dit aangepast. Dmw van een aantal `psql -f <file.sql>` commando's heb ik de database schema's en tabellen aangemaakt.
+Vervolgens moeten de database tabellen worden ingeladen. In staan in de map: [Broncode/database-code-58.0.4/brp-database/src/main/resources/bmr/Postgres/](../tree/1evrijgave/Broncode/database-code-58.0.4/brp-database/src/main/resources/bmr/Postgres/) Voor het gemak heb ik alle tabellen ingeladen, en dat ging prima. Ik moest een kleine aanpassing making ivm met een validate melding gerelateerd aan locale encoding en mogelijk veroorzaakt door een verschil in Postgres versie, ik heb het verder niet uitgezocht. In deze code base is dit aangepast. Dmv van een aantal `psql -f <file.sql>` commando's heb ik de database schema's en tabellen aangemaakt.
 
 Op dit moment draait de database!
 
 ## Beheer-UI
+
 De volgende applicatie is de beheer ui. Dit lijkt de enige applicatie te zijn met een user interface. Om deze applicatie op te starten moet de java code gecompileerd worden. Dat gaat niet zonder problemen. Dit komt door het ontbreken van een aantal projecten, en de tests. De tests zijn een probleem omdat een aantal projecten afhankelijk is van test jars en daarom niet compileren. Verder ontbreekt het migratie project. Dit is een probleem omdat een aantal andere projecten afhankelijk is van deze projecten. 
 
 Om het te compileren heb ik daarom mock bestanden voor de test projecten en mock classen voor het migratie project gemaakt. Deze mock classen hebben geen implementatie.
